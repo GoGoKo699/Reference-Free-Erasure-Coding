@@ -53,8 +53,7 @@ The power-of-two truncation used for the encoder changes only $`C_d`$. Its norma
 
 Write $`X\sim\mathrm{Bin}(n,p)`$, $`\mu=np`$, $`\sigma^2=np(1-p)`$ and $`z=\Phi^{-1}(1-\varepsilon)`$. Take
 ```math
- t=\lceil\mu+\sigma z\rceil+a,qquad
- K\le d^{n-2t}\left(\frac{1+t}{1+n}\right)^\gamma
+ t=\lceil\mu+\sigma z\rceil+a,\qquad K\le d^{n-2t}\left(\frac{1+t}{1+n}\right)^\gamma
 ```
 with a constant integer $`a\ge0`$. The analysis applies for fixed $`p\in(0,1/2)`$ or for varying $`p\to0`$ with $`\mu\to\infty`$. In each case $`t/\mu\to1`$. The displayed value of $`K`$ is eventually below either chosen projector rank, since the singlet dimension is of order $`d^n/(1+n)^\gamma`$ while $`d^{-2t}(1+t)^\gamma\to0`$. We take the largest power of two below this value for the circuit implementation.
 
