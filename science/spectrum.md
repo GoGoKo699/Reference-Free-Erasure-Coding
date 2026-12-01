@@ -25,7 +25,7 @@ All unmatched survivor blocks have eigenvalue zero. The nonzero eigenvalue shown
 The hook-length and Weyl dimension formulas have the same Vandermonde factor. Their ratio is
 ```math
 \frac{f^\mu}{r_\mu}
-  =\frac{e!\,\prod_{i<j}(j-i)}{\prod_{i=1}^{d}(\mu_i+d-i)!}.
+  =\frac{e!\,\prod_{i\lt j}(j-i)}{\prod_{i=1}^{d}(\mu_i+d-i)!}.
 ```
 The maximum ratio occurs at the balanced partition. If its longest and shortest rows differ by at least two, move a box from the last longest row to the first shortest row. This preserves the ordering and fit within the rectangle. Let $`u`$ and $`v`$ be the two original row lengths plus their shifts $`d-i`$. The move changes the factorial product by $`(v+1)/u\lt 1`$. Iterating gives $`\mu_*=(q+1)^r q^{d-r}`$, where $`e=dq+r`$, with the empty cut and full cut included. In particular,
 ```math
