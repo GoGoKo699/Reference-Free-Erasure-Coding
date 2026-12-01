@@ -1,0 +1,18 @@
+# Reference-Free Erasure Coding
+
+> Singlet-sector quantum codes attain the ordinary flagged-erasure capacity and Gaussian dispersion under an unknown collective rotation.
+
+## Scientific account
+
+- [Channel model and coding theorem](science/model.md): logical task, loss and frame assumptions, fidelity convention, normal approximation, and converse.
+- [Survivor spectrum](science/spectrum.md): rectangular sector, eigenvalues, exact maximum and asymptotic purity.
+- [Finite-block coding theorem](science/achievability.md): moment calculation, conditional error and binomial quantile, including sparse loss.
+- [Encoder and recovery](science/encoder-and-recovery.md): exact Clifford second moment, coherent tableau indexing, inverse Schur transform and polar-decomposition recovery.
+- [Related work](references/RELATED_WORK.md): inherited methods and comparisons.
+
+## Learning and verification
+
+- [Watrous bridge](learning/ANCHOR_BRIDGE.md)
+- [30 milestones](learning/MILESTONES.md)
+- [Worked examples](learning/WORKED_EXAMPLES.md)
+- [Reproduction instructions](verification/README.md)
