@@ -7,6 +7,8 @@
 - [Channel model and coding theorem](science/model.md): logical task, loss and frame assumptions, fidelity convention, normal approximation, and converse.
 - [Survivor spectrum](science/spectrum.md): rectangular sector, eigenvalues, exact maximum and asymptotic purity.
 - [Finite-block coding theorem](science/achievability.md): moment calculation, conditional error and binomial quantile, including sparse loss.
+- [Exact heralded coding](science/exact-heralded-erasure.md) explains Schur multiplicity filters, the Gaussian Gram bound, and the bounded achievability backoff under exact accepted recovery.
+- [Covariant-Erasure-Yield](https://github.com/GoGoKo699/Covariant-Erasure-Yield) develops the Gram recovery criterion and gives the complementary finite singlet-yield comparison.
 - [Encoder and recovery](science/encoder-and-recovery.md): exact Clifford second moment, coherent tableau indexing, inverse Schur transform and polar-decomposition recovery.
 - [Related work](references/RELATED_WORK.md): inherited methods and comparisons.
 

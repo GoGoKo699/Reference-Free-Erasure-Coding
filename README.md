@@ -19,6 +19,12 @@ For a code of dimension $`K`$ using $`n`$ physical carriers, the achievable boun
 
 Here $`\Phi`$ is the standard normal cumulative distribution function. The ordinary erasure converse gives the same two leading terms with an $`O((\log n)^2)`$ upper remainder. The unknown rotation can therefore cost at most that remainder at fixed loss, while the singlet construction already attains the Gaussian expression to bounded backoff.
 
+## Exact recovery with a success flag
+
+A single singlet encoder also attains the same capacity and Gaussian term with bounded achievability backoff when each accepted recovery must be the logical identity times its success probability. This condition preserves every logical state entangled with an external reference. Failure is averaged over the iid erasure flags, and the decoder uses a separate trace-nonincreasing operation for each flag. The proof uses random singlet isometries and Schur multiplicity filters. [Exact heralded coding](science/exact-heralded-erasure.md)
+
+[Covariant-Erasure-Yield](https://github.com/GoGoKo699/Covariant-Erasure-Yield) supplies the Gram-matrix criterion for exact recovery. The [eight-qubit sister example](https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/main/science/singlet-erasure.md) applies it to two singlet Schur blocks at logical dimension three and compares their yield with an unconstrained Haar encoder.
+
 ## Read the science
 
 | Question | Source |
@@ -26,6 +32,7 @@ Here $`\Phi`$ is the standard normal cumulative distribution function. The ordin
 | What does a frame-independent code transmit, and how is error measured? | [Channel and theorem](science/model.md) |
 | Why does the singlet sector's smaller dimension avoid a logarithmic rate loss? | [Survivor spectrum](science/spectrum.md) |
 | How do conditional recovery and the erasure-count quantile combine? | [Coding bound and loss regimes](science/achievability.md) |
+| Can the accepted map preserve every input and its reference exactly? | [Exact heralded coding](science/exact-heralded-erasure.md) |
 | How are the encoder and flag-dependent recovery specified? | [Encoder and recovery](science/encoder-and-recovery.md) |
 | Which ingredients come from prior work? | [Related work](references/RELATED_WORK.md) · [Bibliography](references/references.bib) |
 
@@ -33,7 +40,7 @@ The [Watrous bridge](learning/ANCHOR_BRIDGE.md), [30 milestones](learning/MILEST
 
 ## Scope
 
-Carrier identities and erasure flags are available. The unknown rotation is common to a block and can change between blocks. The guarantee is entanglement infidelity averaged over loss patterns, uniformly over the rotation. The construction uses joint local operations at the encoder and decoder. The Clifford and inverse Schur transform give a polynomial-size encoder at controlled synthesis accuracy. The recovery's gate complexity and the optimal overhead as the loss rate vanishes remain open.
+Carrier identities and erasure flags are available. The unknown rotation is common to a block and can change between blocks. Both guarantees average over loss patterns and hold uniformly over the rotation. For the original entanglement-infidelity guarantee, the Clifford and inverse Schur transform give a polynomial-size encoder at controlled synthesis accuracy. The exact heralded construction uses a Haar encoder and joint local recovery operations. Gate complexity for the exact construction and the optimal overhead as the loss rate vanishes remain open.
 
 ## Purpose and contact
 
