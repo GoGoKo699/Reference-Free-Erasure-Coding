@@ -174,6 +174,8 @@ The map has **30 milestones**. The first 12 introduce the communication task, te
 **Prerequisites.** M12, M21, M23.  
 **Connection.** The average splits into an upper tail and a controlled contribution from below the threshold. [Achievability](../science/achievability.md) · [Worked examples](WORKED_EXAMPLES.md)
 
+**Exact-recovery exercise.** Derive the filter from the least singular value of each Schur synthesis block. Apply Cauchy–Schwarz with the Schur weights to recover the geometric rejection profile for the exact accepted operation. [Exact heralded coding](../science/exact-heralded-erasure.md)
+
 ### M25 Local binomial smoothing
 
 **Question.** Why is a constant shift of the threshold sufficient at fixed loss probability?  

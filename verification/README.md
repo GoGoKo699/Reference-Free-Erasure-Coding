@@ -5,6 +5,7 @@ Run the script from the repository root with Python 3.11 or later. The reference
 ```sh
 python -m pip install numpy scipy
 python verification/verify.py
+python verification/verify_quantile.py
 ```
 
 | Check | Calculation |
@@ -13,6 +14,8 @@ python verification/verify.py
 | Dense spectrum | Build the singlet projector in the computational basis by imposing zero weight and annihilation by the collective simple raising operators. Trace out the erased sites and compare every eigenvalue with the Schur calculation. |
 | Haar moments | Enumerate subspaces from complete families of mutually unbiased bases in sector dimensions two and five. Compare their projector second moment with the Haar formula, then evaluate the mean squared Hilbert–Schmidt decoupling error independently through explicit partial traces. |
 | Binomial smoothing | Compare the direct binomial average of the clipped conditional error bound with its two tails and geometric middle bound. Compute the maximum integer $\log_d M$ certified by the direct average for each tested parameter set. |
+
+The [exact heralded quantile check](verify_quantile.py) uses the Python standard library. It checks that the Schur multiplicity products sum to the singlet dimension, reproduces the two eight-qubit blocks, and evaluates the exact-heralded failure bound on a fixed-loss numerical grid. The output separates the probability of counts above the cutoff from the bound on rejected mass below it. The reported values evaluate a sufficient bound with floating-point binomial probabilities. The [proof](../science/exact-heralded-erasure.md) gives the asymptotic estimate.
 
 The Haar comparison uses a deterministic ensemble. For each basis, take all subsets of the specified cardinality with equal weight. The projector second moment tests the one- and two-column terms supplied by the complete mutually unbiased bases. The decoupling norm is invariant under the choice of basis within each selected subspace.
 

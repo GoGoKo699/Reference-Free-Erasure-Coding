@@ -5,6 +5,7 @@ John Watrous, *The Theory of Quantum Information* (Cambridge University Press, 2
 | Read in Watrous | Use in this project |
 | --- | --- |
 | 2.1.3, “Reductions and purifications of quantum states” | Read a partial trace as discarding actual carriers. Construct the joint purification of the logical reference, erased carriers, and survivors. |
+| 2.2.2, “Representations and characterizations of channels” | Use the Kraus and Choi representations to read a rank-one accepted Choi matrix as a scalar identity channel. The Stinespring representation gives the contraction used in the heralded decoder. |
 | 3.2.1, “Elementary properties of the fidelity function,” and 3.2.2, “Characterizations of the fidelity function” | Distinguish the root fidelity from squared operational fidelity. Apply Uhlmann’s theorem (Theorem 3.22) to find a recovery isometry acting on the survivors. |
 | 3.2.3, “Further properties of the fidelity function” | Convert trace-norm decoupling into a bound on entanglement infidelity using the Fuchs–van de Graaf inequalities. |
 | 7.1.1, “The subspace of permutation-invariant vectors,” and 7.1.2, “The algebra of permutation-invariant operators” | Identify the actions of permutations and tensor powers. Follow the symmetric and antisymmetric projectors and the two-copy swap used in the random-code calculation. |
@@ -27,5 +28,9 @@ John Watrous, *The Theory of Quantum Information* (Cambridge University Press, 2
 2. **Calculate what survives.** The same proof pairs complementary Young diagrams across the erased and surviving subsets. A hook-length and Weyl dimension calculation identifies the largest marginal eigenvalue. Its constant-factor comparison with the fully mixed survivor state for extensive loss is what keeps the random-code dimension at the ordinary erasure scale.
 3. **Build a recovery from decoupling.** The [achievability proof](../science/achievability.md) uses the two-copy moment to bound the part of the erased state that is correlated with $`R`$. Uhlmann’s theorem then identifies an isometry on $`B`$ that recovers the logical state. The [encoder and recovery](../science/encoder-and-recovery.md) specify this operation for each erasure flag.
 4. **Average over losses.** Conditional error decays geometrically below the design threshold. The binomial tail above it accounts for the leading contribution to the fixed infidelity, and the ordinary erasure converse applies by setting the unknown rotation to the identity. See the [channel model and result](../science/model.md) and the [worked examples](WORKED_EXAMPLES.md).
+
+## Exact recovery as a flagged operation
+
+Write each encoded logical basis vector in an erased basis, with its surviving vectors as columns of a synthesis matrix. Use the Kraus and Choi representations to show that a successful decoder must send each erased column block to a scalar multiple of the logical identity. Stack the accepted Kraus operators into a contraction to obtain the Gram inequality. In a singlet sector, the receiver can discard the Schur representation factor and run this filter on its multiplicity register. The minimum singular value supplies a feasible filter, and a Schur-weighted Gaussian bound keeps its total rejection concentrated near the binomial quantile. [Exact heralded coding](../science/exact-heralded-erasure.md) · [Gram-matrix recovery criterion](https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/main/science/exact_recovery.md)
 
 Follow the [30-milestone map](MILESTONES.md) for the full reading order.
