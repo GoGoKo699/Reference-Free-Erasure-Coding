@@ -1,0 +1,19 @@
+# Verification
+
+Run the script from the repository root with Python 3.11 or later. The reference run used Python 3.12.14, NumPy 2.3.5, and SciPy 1.17.0.
+
+```sh
+python -m pip install numpy scipy
+python verification/verify.py
+```
+
+| Check | Calculation |
+| --- | --- |
+| Exact spectrum | Enumerate the erased partitions and their complementary survivor partitions for $d=2,3,4,5$. Check exact rational trace normalization and compare the largest eigenvalue with the balanced-partition factorial formula. |
+| Dense spectrum | Build the singlet projector in the computational basis by imposing zero weight and annihilation by the collective simple raising operators. Trace out the erased sites and compare every eigenvalue with the Schur calculation. |
+| Haar moments | Enumerate subspaces from complete families of mutually unbiased bases in sector dimensions two and five. Compare their projector second moment with the Haar formula, then evaluate the mean squared Hilbert–Schmidt decoupling error independently through explicit partial traces. |
+| Binomial smoothing | Compare the direct binomial average of the clipped conditional error bound with its two tails and geometric middle bound. Compute the maximum integer $\log_d M$ certified by the direct average for each tested parameter set. |
+
+The Haar comparison uses a deterministic ensemble. For each basis, take all subsets of the specified cardinality with equal weight. The projector second moment tests the one- and two-column terms supplied by the complete mutually unbiased bases. The decoupling norm is invariant under the choice of basis within each selected subspace.
+
+The finite-size calculation covers $d=2,3$, five block sizes from 192 to 3072, three erasure probabilities, and four infidelities. Its Gaussian shortfalls describe that grid and the stated sufficient bound. The proof supplies the asymptotic estimate.

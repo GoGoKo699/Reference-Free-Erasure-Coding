@@ -6,14 +6,14 @@ Each carrier is erased independently with fixed probability $`p`$. The erasure p
 
 ```math
 \mathcal N_U(\rho)=\bigoplus_{E\subseteq[n]} p^e(1-p)^b
-     \operatorname{Tr}_E\!\left[U^{\otimes n}\rho(U^{\dagger})^{\otimes n}\right].
+     \mathrm{Tr}_E\!\left[U^{\otimes n}\rho(U^{\dagger})^{\otimes n}\right].
 ```
 
 An encoder maps a $`K`$-dimensional logical system to the block. The flag lets the receiver choose a recovery on $`B`$. Let $`\Phi_K`$ be the normalized maximally entangled projector between the logical system and an inaccessible reference. Let $`\mathcal C_U`$ be the encoded and decoded channel, including the average over flags. We measure entanglement infidelity by
 
 ```math
-\varepsilon_U=1-\operatorname{Tr}\left[\Phi_K
-    (\operatorname{id}\otimes\mathcal C_U)(\Phi_K)\right].
+\varepsilon_U=1-\mathrm{Tr}\left[\Phi_K
+    (\mathrm{id}\otimes\mathcal C_U)(\Phi_K)\right].
 ```
 
 The uniform requirement is $`\sup_U\varepsilon_U\le\varepsilon`$. The overlap above is the squared fidelity against the pure maximally entangled target. It is distinct from an error measured with a supremum over every logical-reference input.
