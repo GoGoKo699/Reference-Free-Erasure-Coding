@@ -18,3 +18,10 @@
 - [30 milestones](learning/MILESTONES.md)
 - [Worked examples](learning/WORKED_EXAMPLES.md)
 - [Reproduction instructions](verification/README.md)
+
+## Bounded expected losses and the largest multiplicity space
+
+When the expected number of erasures stays bounded, [a code in a large Schur multiplicity space](science/extension.md) has optimal redundancy ((d−1)(d+2)/4) log₂ n + O(1) bits at fixed entanglement infidelity. For qubits the coefficient falls from 3/2 for the singlet construction to 1. The loss pattern is flagged and the guarantee is averaged over it.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

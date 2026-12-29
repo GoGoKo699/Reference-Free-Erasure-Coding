@@ -217,3 +217,9 @@ The map has **30 milestones**. The first 12 introduce the communication task, te
 **Target.** Explain the chain from the rectangular singlet through the balanced marginal, fixed-code decoupling, recovery, and binomial smoothing to the ordinary-erasure comparison.  
 **Prerequisites.** M16, M19, M22, M25, M26, M27, M28, M29.  
 **Connection.** Attribute exact frame elimination to the encoding sector and the fixed-error finite-blocklength guarantee to its spectrum and the coding argument. [Project overview](../README.md) · [Scientific model](../science/model.md)
+
+## Apply the final milestone
+
+**Compare singlet and multiplicity codes.** For six qubits the multiplicities at spins 3, 2, 1 and 0 are 1, 5, 9 and 5. Verify them by successive differences of binomial coefficients. At spin 1 an unknown rotation acts on the three-dimensional spin factor, leaving the nine-dimensional multiplicity usable. Trace one carrier to see why a diagram label and a branching path must be distinguished.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)
