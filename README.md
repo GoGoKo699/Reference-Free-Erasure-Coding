@@ -19,6 +19,12 @@ For a code of dimension $`K`$ using $`n`$ physical carriers, the achievable boun
 
 Here $`\Phi`$ is the standard normal cumulative distribution function. The ordinary erasure converse gives the same two leading terms with an $`O((\log n)^2)`$ upper remainder. The unknown rotation can therefore cost at most that remainder at fixed loss, while the singlet construction already attains the Gaussian expression to bounded backoff.
 
+## Bounded expected losses and the largest multiplicity space
+
+When the expected number of erasures stays bounded, [a code in a large Schur multiplicity space](science/extension.md) has optimal redundancy ((d−1)(d+2)/4) log₂ n + O(1) bits at fixed entanglement infidelity. For qubits the coefficient falls from 3/2 for the singlet construction to 1. The loss pattern is flagged and the guarantee is averaged over it.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## Exact recovery with a success flag
 
 A single singlet encoder also attains the same capacity and Gaussian term with bounded achievability backoff when each accepted recovery must be the logical identity times its success probability. This condition preserves every logical state entangled with an external reference. Failure is averaged over the iid erasure flags, and the decoder uses a separate trace-nonincreasing operation for each flag. The proof uses random singlet isometries and Schur multiplicity filters. [Exact heralded coding](science/exact-heralded-erasure.md)
@@ -40,7 +46,7 @@ The [Watrous bridge](learning/ANCHOR_BRIDGE.md), [30 milestones](learning/MILEST
 
 ## Scope
 
-Carrier identities and erasure flags are available. The unknown rotation is common to a block and can change between blocks. Both guarantees average over loss patterns and hold uniformly over the rotation. For the original entanglement-infidelity guarantee, the Clifford and inverse Schur transform give a polynomial-size encoder at controlled synthesis accuracy. The exact heralded construction uses a Haar encoder and joint local recovery operations. Gate complexity for the exact construction and the optimal overhead as the loss rate vanishes remain open.
+Carrier identities and erasure flags are available. The unknown rotation is common to a block and can change between blocks. Both guarantees average over loss patterns and hold uniformly over the rotation. For the original entanglement-infidelity guarantee, the Clifford and inverse Schur transform give a polynomial-size encoder at controlled synthesis accuracy. The exact heralded construction uses a Haar encoder and joint local recovery operations. Gate complexity for the exact construction and the optimal overhead for vanishing loss rates with diverging expected loss remain open.
 
 ## Purpose and contact
 

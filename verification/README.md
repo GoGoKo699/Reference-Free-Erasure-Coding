@@ -20,3 +20,7 @@ The [exact heralded quantile check](verify_quantile.py) uses the Python standard
 The Haar comparison uses a deterministic ensemble. For each basis, take all subsets of the specified cardinality with equal weight. The projector second moment tests the one- and two-column terms supplied by the complete mutually unbiased bases. The decoupling norm is invariant under the choice of basis within each selected subspace.
 
 The finite-size calculation covers $d=2,3$, five block sizes from 192 to 3072, three erasure probabilities, and four infidelities. Its Gaussian shortfalls describe that grid and the stated sufficient bound. The proof supplies the asymptotic estimate.
+
+## Bounded expected losses and the largest multiplicity space
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
