@@ -37,3 +37,11 @@ Theorem 3.1 gives the ordinary erasure channel's normal approximation under unas
 - John Watrous, [The Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge University Press (2018), provides the purification and fidelity tools for the deterministic decoder.
 
 [Model](../science/model.md) · [Spectrum](../science/spectrum.md) · [Coding proof](../science/achievability.md)
+
+## Two bags and a common frame
+
+The [two-bag result](../science/two-bag-purity.md) combines a common reference frame mismatch with independent permutations and an extensive worst-case loss. Its [companion proof](https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/main/science/two-bags.md) supplies the common multiplicity, fixed-cut reduction and both branching indices.
+
+- I. Pak, G. Panova and D. Yeliussizov, [On the largest Kronecker and Littlewood–Richardson coefficients](https://arxiv.org/abs/1804.04693), JCTA 165 (2019), 44–77, study the size of large multiplicities. Dimension estimates motivate the encoding. A separate weighted recoupling estimate is needed after deletion.
+- Y. Ouyang, [Permutation-invariant quantum coding for quantum deletion channels](https://arxiv.org/abs/2102.02494), connects permutation invariance to deletion correction. Here locally mixed permutation registers allow general shapes and a shared unitary acts across the bags.
+- J. Watrous, [The Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, §§2.2, 3.2, 7.1–7.2, supplies channel dilations, fidelity and Haar integration.

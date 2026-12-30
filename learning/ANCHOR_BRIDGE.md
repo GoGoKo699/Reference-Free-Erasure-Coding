@@ -34,3 +34,7 @@ John Watrous, *The Theory of Quantum Information* (Cambridge University Press, 2
 Write each encoded logical basis vector in an erased basis, with its surviving vectors as columns of a synthesis matrix. Use the Kraus and Choi representations to show that a successful decoder must send each erased column block to a scalar multiple of the logical identity. Stack the accepted Kraus operators into a contraction to obtain the Gram inequality. In a singlet sector, the receiver can discard the Schur representation factor and run this filter on its multiplicity register. The minimum singular value supplies a feasible filter, and a Schur-weighted Gaussian bound keeps its total rejection concentrated near the binomial quantile. [Exact heralded coding](../science/exact-heralded-erasure.md) · [Gram-matrix recovery criterion](https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/main/science/exact_recovery.md)
 
 Follow the [30-milestone map](MILESTONES.md) for the full reading order.
+
+## A common frame on two unordered bags
+
+Apply Watrous §§7.1–7.2 to two independent permutation actions and a single unitary action. Use §2.2.2 to dilate the [two-bag channel](../science/two-bag-purity.md). The register E in the two-copy calculation now indexes the Kraus list. Only the retained survivor register can be used for the purification isometry in §3.2. A receiver cannot condition on either the erased positions or the lost diagram. Work through the [two-bag exercise](MILESTONES.md#two-bag-exercise).
