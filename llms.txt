@@ -25,3 +25,7 @@ When the expected number of erasures stays bounded, [a code in a large Schur mul
 - Derivation and limits — science/extension.md
 - Worked exercise — learning/MILESTONES.md
 - Numerical checks — verification/check_extension.py
+
+## Two unordered bags in a common unknown frame
+
+Use science/two-bag-purity.md for the spectral bound, single decoder, uniform approximate transmission and the small entanglement-breaking example. The input multiplicity and loss reduction are at https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/main/science/two-bags.md. Slot identities and erasure flags are unavailable in this model. Run python3 verification/check_two_bags.py for the finite check. See learning/MILESTONES.md for the two-bag exercise.

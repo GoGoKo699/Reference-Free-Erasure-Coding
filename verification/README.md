@@ -24,3 +24,7 @@ The finite-size calculation covers $d=2,3$, five block sizes from 192 to 3072, t
 ## Bounded expected losses and the largest multiplicity space
 
 From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
+
+## Two unordered bags
+
+Run `python3 verification/check_two_bags.py` using NumPy. The [test](check_two_bags.py) builds adjacent transpositions in Young's orthogonal basis for (3,2,1). It uses the class sum eigenvalues, equal to the sum of box contents for a shape, to form the initial and final projectors. The six probabilities for a maximally mixed multiplicity are (7,6,3,3,6,7)/32. Check that the purity is 47/256 and the largest probability is 7/32, below the row bound 1/4. This [finite example](../science/two-bag-purity.md#one-deletion-can-destroy-a-no-loss-qubit) has one deletion in three first-bag slots. It tests the reduction independently of the asymptotic entropy estimate.

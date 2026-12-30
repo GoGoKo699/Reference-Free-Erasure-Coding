@@ -31,6 +31,12 @@ A single singlet encoder also attains the same capacity and Gaussian term with b
 
 [Covariant-Erasure-Yield](https://github.com/GoGoKo699/Covariant-Erasure-Yield) supplies the Gram-matrix criterion for exact recovery. The [eight-qubit sister example](https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/main/science/singlet-erasure.md) applies it to two singlet Schur blocks at logical dimension three and compares their yield with an unconstrained Haar encoder.
 
+## Two bags without slot labels
+
+An unknown common rotation and independent scrambling within two bags leave a joint multiplicity available. With n packets of dimension 2n in each bag, any ⌊n/8⌋ deletions from the first bag still allow ⌊n/10⌋ logical qubits with exponentially small entanglement infidelity. A single decoder uses bag identities and sizes alone.
+
+[Unordered Quantum Packets](https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/main/science/two-bags.md) derives the two branching multiplicities of this channel. The [survivor-purity proof](science/two-bag-purity.md) shows why only one of them enters the spectral bound. A [six-packet calculation](verification/README.md#two-unordered-bags) illustrates how a single deletion can destroy a no-loss qubit. [Learning exercise](learning/MILESTONES.md#two-bag-exercise)
+
 ## Read the science
 
 | Question | Source |
@@ -46,7 +52,7 @@ The [Watrous bridge](learning/ANCHOR_BRIDGE.md), [30 milestones](learning/MILEST
 
 ## Scope
 
-Carrier identities and erasure flags are available. The unknown rotation is common to a block and can change between blocks. Both guarantees average over loss patterns and hold uniformly over the rotation. For the original entanglement-infidelity guarantee, the Clifford and inverse Schur transform give a polynomial-size encoder at controlled synthesis accuracy. The exact heralded construction uses a Haar encoder and joint local recovery operations. Gate complexity for the exact construction and the optimal overhead for vanishing loss rates with diverging expected loss remain open.
+For the labelled-carrier results, carrier identities and erasure flags are available. The unknown rotation is common to a block and can change between blocks. The labelled guarantees average over loss patterns and hold uniformly over the rotation. The two-bag variant has growing packet dimension and a uniform guarantee over fixed cuts. For the original entanglement-infidelity guarantee, the Clifford and inverse Schur transform give a polynomial-size encoder at controlled synthesis accuracy. The exact heralded construction uses a Haar encoder and joint local recovery operations. Gate complexity for the exact construction and the optimal overhead for vanishing loss rates with diverging expected loss remain open.
 
 ## Purpose and contact
 

@@ -223,3 +223,9 @@ The map has **30 milestones**. The first 12 introduce the communication task, te
 **Compare singlet and multiplicity codes.** For six qubits the multiplicities at spins 3, 2, 1 and 0 are 1, 5, 9 and 5. Verify them by successive differences of binomial coefficients. At spin 1 an unknown rotation acts on the three-dimensional spin factor, leaving the nine-dimensional multiplicity usable. Trace one carrier to see why a diagram label and a branching path must be distinguished.
 
 [Full derivation](../science/extension.md) · [Overview](../README.md)
+
+## Two-bag exercise
+
+- **M07–M09.** Replace labelled erasures with [two unordered bags](../science/two-bag-purity.md). Couple the two unitary factors under their common action. Decide which diagram labels the receiver can obtain without slot identities.
+- **M16 and M20–M21.** In the [one-deletion example](../science/two-bag-purity.md#one-deletion-can-destroy-a-no-loss-qubit) each of six output blocks has multiplicity one. Square the six probabilities and sum them to get 47/256. Explain why the input qubit cannot survive even though the classical result has six values.
+- **M22–M23 and M29–M30.** For large n replace the flag-dependent decoders by a single recovery for the reduced channel. Show why using the lost partition as a flag would change the receiver's information. Compare the threshold per n with the threshold per 2n transmitted packets. The latter is half as large.
